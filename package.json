@@ -1,0 +1,35 @@
+{
+  "name": "hot-deal-mailer",
+  "version": "1.0.0",
+  "description": "TypeScript tool tự động gửi email newsletter chứa những deal mới nhất tới danh sách subscriber từ MongoDB. Có cronjob chạy mỗi thứ Hai 08:00 giờ Việt Nam.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx src/server.ts",
+    "send-now": "tsx src/scripts/sendNow.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bullmq": "^5.74.1",
+    "dotenv": "^17.4.2",
+    "ioredis": "^5.10.1",
+    "mongoose": "^9.4.1",
+    "node-cron": "^4.2.1",
+    "nodemailer": "^8.0.5"
+  },
+  "devDependencies": {
+    "@types/mongoose": "^5.11.96",
+    "@types/node": "^25.6.0",
+    "@types/node-cron": "^3.0.11",
+    "@types/nodemailer": "^8.0.0",
+    "@vitest/coverage-v8": "^4.1.4",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2",
+    "vitest": "^4.1.4"
+  }
+}
